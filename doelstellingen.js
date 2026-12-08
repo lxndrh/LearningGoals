@@ -4791,7 +4791,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -4866,7 +4866,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
